@@ -15,7 +15,7 @@
 
 ----
 # Player Commands
-There commands are intended to be used by players.
+These commands are intended to be used by players.
 Player needs to have permission `economy.use` to use any of these.
 
 ----
