@@ -14,4 +14,3 @@ This Wiki Page is created to make working with the Economy plugin as easy as pos
 
 ### Other
 - [Commands and Permissions](https://github.com/ThePlay3r/Economy/wiki/Commands-And-Permissions)
-- [Placeholders](https://github.com/ThePlay3r/Economy/wiki/Placeholders)
