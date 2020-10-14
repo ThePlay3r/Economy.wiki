@@ -15,7 +15,7 @@
 
 ----
 # Player Commands
-These commands are intended to be used by players.
+These commands are intended to be used by players. <br>
 Player needs to have permission `economy.use` to use any of these.
 
 ----
@@ -71,7 +71,7 @@ Sends selected amount of money to player.
 
 ----
 # Admin Commands
-These commands are intended to be used by admins.
+These commands are intended to be used by admins. <br>
 Player needs to have permission `aeconomy.use` to use any of these.
 
 ----
