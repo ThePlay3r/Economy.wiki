@@ -28,7 +28,7 @@ Feel free to create a new [`issue`](https://github.com/ThePlay3r/Economy/issues)
 
 **|** [`Overview`](https://github.com/ThePlay3r/Economy/wiki/Commands-And-Permissions#overview) <br>
 **|** [`Player Commands`](https://github.com/ThePlay3r/Economy/wiki/Commands-And-Permissions#player-commands) <br>
-**|** [`Player Commands`](https://github.com/ThePlay3r/Economy/wiki/Commands-And-Permissions#admin-commands)
+**|** [`Admin Commands`](https://github.com/ThePlay3r/Economy/wiki/Commands-And-Permissions#admin-commands)
 </details>
 
 <details>
